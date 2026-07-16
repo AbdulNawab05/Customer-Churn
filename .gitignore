@@ -1,0 +1,40 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Model files (generated after training)
+model/*.pkl
+model/*.joblib
+model/*.sav
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
+
+# Streamlit cache
+.streamlit/cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
